@@ -1,0 +1,22 @@
+# Игнорирование стандартных файлов
+AppData/
+Cookies/
+Local Settings/
+NTUSER.*
+*.LOG*
+OneDrive/
+Pictures/
+Music/
+Videos/
+Documents/
+Downloads/
+Links/
+Saved Games/
+Searches/
+YandexDisk/
+.bash_history
+.ssh/*
+.gitconfig
+.lesshst
+.viminfo
+.vscode/
